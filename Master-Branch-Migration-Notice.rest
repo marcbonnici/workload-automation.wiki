@@ -22,8 +22,8 @@ Switch to your master branch:
 ``git checkout master``
 
 Hard reset your branch. Substituting <remote> for the name of your remote
-tracking the main repository. This is usually either ``upstream`` or ``origin``.
-(This can be checked with ``git remote -v``):
+tracking the main repository. (This is usually either ``upstream`` or ``origin`` 
+and can be checked with ``git remote -v``):
 
 ``git reset --hard <remote>/master``
 
