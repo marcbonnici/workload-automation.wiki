@@ -1,0 +1,30 @@
+Master Branch Page - WA 3 Release 
+==================================
+
+For the release of WA3 we will be moving WA2 from the ``master`` branch to
+``legacy`` and WA3 will be moving from ``next`` to ``master``. (For
+compatibility we will track the master branch on ``next`` until
+the next release.)
+
+If you have work you wish to keep for WA2 please ensure you backup your work
+before you attempt to update your master branch as all your local files will be
+removed.
+
+Once you are ready to update your master branch from WA2 to WA3 please execute
+the following commands:
+
+Retrieve the latest version of the repository:
+
+``git fetch --all``
+
+Switch to your master branch:
+
+``git checkout master``
+
+Hard reset your branch. Substituting <remote> for the name of your remote
+tracking the main repository. This is usually either ``upstream`` or ``origin``.
+(This can be checked with ``git remote -v``):
+
+``git reset --hard <remote>/master``
+
+**Warning: This will remove all existing files.**
