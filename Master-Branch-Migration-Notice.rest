@@ -1,4 +1,4 @@
-Master Branch Page - WA 3 Release - 06/07/18
+Master Branch Migration - WA 3 Release - 06/07/18
 ============================================
 
 For the release of WA3 on 06/07/18 we will be moving WA2 from the ``master``
