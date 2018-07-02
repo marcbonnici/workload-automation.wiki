@@ -1,5 +1,5 @@
 Master Branch Migration - WA 3 Release - 06/07/18
-============================================
+=================================================
 
 For the release of WA3 on 06/07/18 we will be moving WA2 from the ``master``
 branch to ``legacy`` and WA3 will be moving from ``next`` to ``master``. (For
@@ -31,4 +31,4 @@ and can be checked with ``git remote -v``):
 
 
 These steps are required as the next branch cannot be merged with the existing master
-branch due to a diverged history and we wish to preserve the existing history of WA3.
+branch due to a diverged history and we wish to preserve the history of WA3 going forward.
